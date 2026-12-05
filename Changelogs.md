@@ -1,3 +1,17 @@
+# [TECHR-v1.5.8] - 2026.12.05
+### Added
+- Added Dynamic Surroundings Resurrected
+- Added Pylons
+### Changed
+- Updated Complementary Shaders – Reimagined
+- Updated Complementary Shaders – Unbound
+- Updated E-LITE shaders (MakeUp edit)
+- Updated BuildCraft Community Edition
+- Updated Deimos Lib
+- Updated Euphoria Patches
+- Updated Fast Events
+- Updated Fusion (Connected Textures)
+- Updated PackagedExCrafting
 # [TECHR-v1.5.7] - 2026.11.18
 ### Fixed
 - Fixed Apotheosis spawner modification items
