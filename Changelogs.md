@@ -1,3 +1,16 @@
+# [TECHR-v1.5.9] - 2026.12.13
+### Fixed
+- Fixed broken quests in the Quest book.
+### Added
+- Added Noise Boost
+### Changed
+- Updated Ad Astra: Giselle Addon
+- Updated BuildCraft Community Edition
+- Updated Euphoria Patches
+- Updated Fast Events
+- Updated JEI/EMI Optimizations
+- Updated Rhenium
+- Updated SuperMartijn642's Core Lib
 # [TECHR-v1.5.8] - 2026.12.05
 ### Added
 - Added Dynamic Surroundings Resurrected
